@@ -1,0 +1,124 @@
+# FICHE DE VEILLE — QUALIOPI CRITÈRE 6
+
+*Veille légale, réglementaire, métiers, pédagogique et handicap (indicateurs 23 à 26)*
+
+**Fiche n° 2026-15 • Réalisée le 14 décembre 2026 • Période couverte : 8 – 14 décembre 2026**
+
+**Organisme :** ________________________    **Visa du responsable :** ____________
+
+## À la une — le fait marquant de la période
+
+**Le Sénat a adopté le PLF 2027 le 9 décembre (188 voix contre 123) avec un article 89 (réforme CPF) profondément réécrit ; la commission mixte paritaire a échoué le soir même, et le Gouvernement a engagé sa responsabilité (49.3) le vendredi 11 décembre sur la partie recettes — quatre motions de censure sont votées ce lundi 14 décembre à partir de 9 h.** Dans le texte du Sénat, l'article 89 « modifié » a été adopté dès le dimanche 6 décembre (compte rendu analytique cité par la presse spécialisée) avec quatre exemptions de la future majoration du reste à charge : amendement II-748 rect. pour les certifications de « compétences transversales stratégiques » (IA, numérique, bureautique, langues — avis favorable de la commission, défavorable du Gouvernement) ; amendement II-72 maintenant l'exonération des demandeurs d'emploi sous un seuil d'activité fixé par décret, avec alignement des conditions du permis de conduire ; quatre amendements identiques (II-712 rect. et identiques — et non « II-70 » comme indiqué par erreur de numérotation dans la fiche n° 2026-14) classant l'artisanat et d'autres secteurs (défense, industrie, souveraineté alimentaire, transition écologique, numérique, médico-social) en secteurs prioritaires, avec avis favorable du Gouvernement ; et amendement II-218 rect. exemptant les projets de création ou reprise d'entreprise accompagnés, pour les demandes à compter du 1er janvier 2027. Les amendements de suppression de l'article et le report au 1er juillet 2027 ont été rejetés : la date d'effet reste fixée aux formations demandées depuis le 1er octobre 2026, et le montant de la majoration reste renvoyé au décret (les « 350 € » ne figurent pas dans la loi). Après l'échec de la CMP (environ une heure de réunion le 9 décembre au soir), l'Assemblée a entamé la nouvelle lecture le 11 décembre à 9 h ; le Gouvernement a engagé deux 49.3 le même jour (recettes de la Sécurité sociale le matin, recettes de l'État l'après-midi), déclenchant quatre motions de censure (deux LFI/Écologistes/PCF à 118 et 116 signataires, deux PS à 61) votées ce lundi à partir de 9 h — seuil : 288 voix ; la gauche totalise 193 députés et le RN n'a déposé aucune motion. **La présente fiche est rédigée le 14 décembre au matin, avant le vote : le résultat des motions et le sort définitif des exemptions CPF du Sénat (un 49.3 sur la partie dépenses, où figure l'article 89, est encore attendu) ne sont pas connus.** En droit positif, rien ne change encore : participation CPF de 150 €, demandeurs d'emploi exonérés.
+
+## 1. Veille légale et réglementaire (indicateur 23)
+
+### PLF 2027 : adoption au Sénat, échec de la CMP, double 49.3 et motions de censure — la semaine où tout s'est accéléré
+
+**08-14/12/2026** — Sénat / LégiFiscal / NosParlementaires / Certiforma / Mon Pôle Formation / CPFormation
+
+Chronologie documentée de la semaine : l'article 89 (CPF), appelé le dimanche 6 décembre, a été adopté « modifié » (voir « À la une ») ; la discussion s'est poursuivie les 7, 8 et 9 décembre ; le mercredi 9 décembre, le Sénat a adopté l'ensemble du PLF 2027 par 188 voix contre 123 (texte n° 40, la partie recettes ayant été adoptée le 29 novembre par 194 voix contre 119) ; la commission mixte paritaire (7 députés, 7 sénateurs), réunie le soir même, a constaté son échec après environ une heure (rapport Sénat n° 262 et résultat des travaux n° 263 déposés le 9 décembre) ; le texte n° 3609 a été transmis à l'Assemblée pour nouvelle lecture, le rapport n° 3615 de Philippe Juvin (commission des finances) déposé le 10 décembre, et la séance ouverte le vendredi 11 décembre à 9 h ; le même jour, le Premier ministre Sébastien Lecornu a engagé la responsabilité du Gouvernement (article 49, alinéa 3) à deux reprises — budget de la Sécurité sociale le matin, recettes du budget de l'État l'après-midi (les deux premières motions de censure sur le PLFSS, votées le 11 au matin sur un précédent 49.3, avaient recueilli 125 et 172 voix, loin des 288 requises). Quatre nouvelles motions de censure ont été déposées le 11 décembre entre 12 h et 16 h 40 ; leur discussion et leur vote sont fixés au lundi 14 décembre à partir de 9 h. Calendrier de fin de course : retour du texte au Sénat vers le 16 décembre, fin du délai constitutionnel de 70 jours le jeudi 17 décembre à minuit (au-delà, le Gouvernement peut mettre le budget en vigueur par ordonnance, sans y être obligé), lecture définitive visée à l'Assemblée le 18 ou 19 décembre. Point de vigilance CPF : la partie « dépenses » de l'État — où se trouvent les articles 88 (apprentissage) et 89 (CPF) — n'a pas encore fait l'objet du 49.3 au moment de la rédaction ; c'est le texte que le Gouvernement retiendra alors qui dira si les exemptions votées par le Sénat (compétences transversales, demandeurs d'emploi, secteurs prioritaires, création d'entreprise) survivent. Une tribune publiée le 11 décembre par CPFormation (Arnaud Portanelli, groupe Lingueo — partie intéressée, les langues représentant selon la Caisse des Dépôts environ 11 % des dossiers CPF 2025) demande au Gouvernement de conserver l'amendement II-748 rect. dans le texte du 49.3 et d'en encadrer l'application par des critères de qualité fixés par décret.
+
+*Impact pour l'organisme : semaine charnière mais rien de définitif — ne prendre aucune décision tarifaire ou commerciale avant le texte final (lecture définitive attendue les 18-19 décembre) ; établir le point flash interne dès le résultat des motions de censure du 14 décembre et surtout après le 49.3 sur la partie dépenses (sort de l'article 89) ; maintenir l'information écrite neutre des candidats : 150 € dus en l'état du droit, demandeurs d'emploi exonérés, complément éventuel rétroactif au 1er octobre 2026 subordonné à la promulgation et au décret ; conserver le scénario budgétaire prudent 2027.*
+
+Source : <https://www.legifiscal.fr/actualites-fiscales/4773-plf-2027-senat-adopte-budget.html> • <https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html> • <https://www.senat.fr/dossier-legislatif/pjlf2027.html> • <https://nosparlementaires.fr/actualites/49-3-budget-2027-juvin-censures-janvier-bilan> • <https://certiforma.fr/cpf-article-89-senat-vote-decembre-2026/> • <https://monpoleformation.fr/reste-a-charge-cpf-2027-vote-senat/> • <https://cpformation.com/langues-cpf-senat-49-3-tribune/>
+
+### Financement de la formation : le Medef a publié ses cinq propositions le 8 décembre
+
+**08/12/2026** — Medef / CPFormation / Mon Pôle Formation
+
+Annoncées en octobre pour « début décembre » (suivi des fiches n° 2026-13 et 2026-14), les propositions du Medef ont été présentées le mardi 8 décembre lors de la journée « Le défi des compétences, de l'école à la retraite » (Paris), avec un document d'orientation (« Faire de la compétence un enjeu de cohésion sociale et de souveraineté ») et une enquête Ifop (405 dirigeants interrogés du 9 au 27 novembre : 58 % citent d'abord les collègues, managers et tuteurs comme source de compétences, contre 24 % la formation continue). Les cinq propositions, telles que décomposées par CPFormation : (1) faire de l'orientation une « grande cause nationale » (bilan d'orientation par élève, immersions en entreprise) ; (2) un plan national « Compétences & IA » (IA, pensée critique et culture scientifique dès le plus jeune âge, formation des enseignants) ; (3) expérimenter une déduction fiscale majorée des dépenses de formation et un suramortissement des investissements technologiques développant les compétences ; (4) inscrire dans la loi un « qui paie quoi » répartissant le financement entre public (socle et priorités nationales), collectif (besoins partagés) et privé (adaptation à l'activité et projets autonomes) ; (5) rendre aux partenaires sociaux un rôle renforcé dans la gouvernance et les décisions budgétaires de France compétences, les contributions des entreprises devant être identifiées et exclusivement consacrées à la formation — proposition directement liée à la contestation de l'article 42 du PLF 2027 (plafonnement de la Cufpa affectée à France compétences à 10,28 Md€ pour un rendement estimé à 11,38 Md€, selon l'analyse CPFormation, soit environ 1,1 Md€ redirigé vers l'État). Le Medef plaide aussi pour la reconnaissance de l'entreprise comme lieu d'apprentissage (tutorat, AFEST) et le passage d'une obligation de moyens à une obligation de résultats, jugée sur les effets (insertion). Nuance de sources : Mon Pôle Formation (10 décembre) parle de « six axes » et prête au suramortissement un ciblage IA/numérique/écologie non confirmé par le Medef ni CPFormation — à vérifier dans le document source.
+
+*Impact pour l'organisme : simples propositions, aucune valeur juridique à ce stade — mais un agenda patronal structuré (obligation de résultats, « qui paie quoi », place du financement privé pour les « projets autonomes ») qui pèsera sur toute réforme 2027-2028 du financement ; à verser au registre de veille ; surveiller la traduction éventuelle dans les débats budgétaires et les positions CPME/U2P.*
+
+Source : <https://www.medef.com/actualites/le-defi-des-competences-les-chefs-d-entreprise-posent-le-diagnostic-le-medef-met-ses-propositions-sur-la-table> • <https://cpformation.com/medef-5-propositions-nation-competences/> • <https://monpoleformation.fr/propositions-medef-formation-professionnelle/>
+
+### Enseignement supérieur privé : commission les 8-9 décembre, séance publique à l'Assemblée demain 15 décembre
+
+**08-15/12/2026** — Assemblée nationale / Thotis / Mon Pôle Formation
+
+Le projet de loi de régulation de l'enseignement supérieur privé (n° 2860, adopté par le Sénat le 1er juin 2026, procédure accélérée) a été examiné en commission des affaires culturelles à partir du 8 décembre (rapporteure : Anne Genetet ; audition du ministre Philippe Baptiste le 7 décembre), pour une séance publique fixée au mardi 15 décembre — calendrier confirmé par la presse spécialisée (conférence des présidents du 24 novembre), le résultat des travaux en commission n'étant pas encore documenté dans les sources consultées. Mesures principales pour le secteur : agrément de l'État à durée limitée après évaluation du Hcéres (avec agrément d'intérêt général pour le non-lucratif) ; extension de la procédure nationale de préinscription (Parcoursup) avec fiche synthétique par formation (nature du diplôme, reconnaissance, coût total) ; obligation de certification qualité pour tout organisme délivrant un titre RNCP quel que soit le mode de financement, et création d'une certification qualité « renforcée » facultative ; encadrement des contrats étudiants (résiliation sans motif jusqu'à 30 jours avant la rentrée, plafonds de 5 % de frais / 10 % d'acompte, amendes administratives) ; interdiction pour les CFA de demander un paiement aux candidats ou apprentis (article 9) ; participation majorée au financement des contrats d'apprentissage pour les établissements sans agrément ni certification renforcée (article 5, en vigueur un an après promulgation selon le texte du Sénat).
+
+*Impact pour l'organisme : à suivre dès demain — pour les organismes délivrant des titres RNCP ou intervenant dans le supérieur (y compris en sous-traitance ou partenariat), l'obligation de certification qualité généralisée et la « certification renforcée » peuvent modifier les conditions d'accès au marché et au financement de l'apprentissage ; consigner l'examen du 15 décembre dans la prochaine fiche.*
+
+Source : <https://thotismedia.com/regulation-enseignement-superieur-prive-le-pjl-examine-assemblee-15-decembre-2026> • <https://monpoleformation.fr/projet-loi-enseignement-superieur-prive/> • <https://www.assemblee-nationale.fr/dyn/17/textes/l17b2860_projet-loi>
+
+### JORF et Qualiopi : aucun texte nouveau identifié sur la période
+
+**08-14/12/2026** — Légifrance / recherches croisées
+
+Aucun décret ni arrêté concernant Qualiopi, le CPF, France compétences, les répertoires nationaux ou les organismes de formation n'a été identifié dans les publications au Journal officiel de la semaine via les recherches effectuées. Limite méthodologique : comme la semaine précédente, les sommaires JORF (n° 0286 et suivants, du 8 au 14 décembre) n'ont pas pu être contrôlés exhaustivement depuis l'outil de veille — le contrôle manuel des sommaires du 1er au 14 décembre reste à faire sur Légifrance. Le cadre Qualiopi est inchangé : référentiel V10 à 33 indicateurs (décret n° 2026-728 du 1er août 2026) en vigueur depuis le 1er novembre, période transitoire V9 jusqu'au 31 décembre (arrêté du 28 octobre 2026) — dernière ligne droite : tous les audits passent en V10 au 1er janvier 2027.
+
+*Impact pour l'organisme : pas de contrainte nouvelle ; J-17 avant la fin de la transition V9 — finaliser la bascule des supports, process et preuves sur les 33 indicateurs ; pour un audit programmé d'ici au 31 décembre, confirmer par écrit le régime retenu avec le certificateur ; compléter le contrôle manuel des sommaires JORF de décembre.*
+
+Source : <https://www.legifrance.gouv.fr/jorf/jo/2026/12/06/0285> (dernier sommaire contrôlé) • <https://certiforma.fr/qualiopi-v10/>
+
+## 2. Veille métiers, compétences et certifications (indicateur 23)
+
+### CPF : France compétences publie une analyse de l'évolution des usages (fiche RUF du 10 décembre)
+
+**10/12/2026** — France compétences
+
+France compétences a publié le 10 décembre une fiche « Observation et évaluation » : « CPF : ce que l'évolution des usages révèle des comportements de formation », adossée à la prochaine édition du Rapport sur l'usage des fonds (RUF). Chiffres clés 2025 : 2,2 Md€ engagés en coûts pédagogiques pour 1,2 million de formations souscrites (-11 % en nombre par rapport à 2024, effort financier global stable à +0,2 %). Entre 2023 et 2025, chez les titulaires non inscrits à France Travail : dossiers -23 %, frais pédagogiques -10 %, durée moyenne passée de 49 à 65 heures, coût moyen de 1 620 à 1 883 €, coût horaire en baisse de 4 € — évolutions que la fiche rattache à la participation financière instaurée en mai 2024 (100 € à l'origine). À l'inverse, les dossiers des titulaires inscrits à France Travail (exonérés) progressent de 27 % sur la période. Enseignements mis en avant : recul des formations courtes, baisse de la part des moins diplômés parmi les utilisateurs (notamment salariés), recours croissant des demandeurs d'emploi ; une enquête en continu est annoncée (ministère du Travail / France compétences / Caisse des Dépôts). Aucun relevé de décisions RNCP/RS n'a par ailleurs été publié dans la fenêtre (dernier relevé : novembre 2026, publié le 26 novembre, couvert en fiche n° 2026-13) ; à noter également une fiche non datée « France compétences, un acteur clé pour l'accompagnement de l'apprentissage » en tête de la page actualités.
+
+*Impact pour l'organisme : donnée stratégique à double titre — elle objective l'effet dépressif du reste à charge sur les volumes CPF (utile pour les prévisions commerciales 2027, a fortiori si la majoration est confirmée) et elle documente le déplacement de la demande vers les formations longues et les demandeurs d'emploi : ajuster ciblage et offre en conséquence ; archiver la fiche au registre de veille métiers (indicateur 23).*
+
+Source : <https://www.francecompetences.fr/fiche/cpf-ce-que-levolution-des-usages-revele-des-comportements-de-formation/> • <https://www.francecompetences.fr/actualites/>
+
+## 3. Veille sur les innovations pédagogiques et technologiques (indicateurs 24-25)
+
+### Volet calme — signaux : plan « Compétences & IA » du Medef, AFEST, et suivi AI Act
+
+**08-14/12/2026** — Medef / CPFormation / suivi AI Act
+
+Pas de publication technologique ou pédagogique majeure propre à la semaine. Trois signaux à consigner : (1) la proposition n° 2 du Medef (8 décembre) appelle à un plan national « Compétences & IA » et sa proposition fiscale vise les investissements technologiques développant les compétences — l'IA s'installe au cœur de l'agenda « compétences » patronal ; (2) le Medef demande la reconnaissance pleine de l'entreprise comme lieu d'apprentissage (tutorat, transmission intergénérationnelle, AFEST) — rappel : l'AFEST est déjà encadrée par le Code du travail (art. D. 6313-3-2) ; (3) suivi AI Act (fiche n° 2026-14) : les obligations de marquage des contenus générés par IA sont en application depuis le 2 décembre, prochaines échéances au 2 février 2027 (interopérabilité des outils de détection) et au 2 décembre 2027 (régime « haut risque » éducation/formation — règlement (UE) 2026/1744) ; l'inventaire des usages IA de l'organisme reste l'action de fond.
+
+*Impact pour l'organisme : aucune obligation nouvelle cette semaine ; poursuivre l'inventaire des usages d'IA (admission, positionnement, évaluation, surveillance) et la traçabilité de la sensibilisation IA de l'équipe ; noter la montée de l'AFEST et de l'IA dans l'agenda des financeurs et du patronat pour l'évolution de l'offre (indicateurs 24-25).*
+
+Source : <https://www.medef.com/actualites/le-defi-des-competences-les-chefs-d-entreprise-posent-le-diagnostic-le-medef-met-ses-propositions-sur-la-table> • <https://cpformation.com/medef-5-propositions-nation-competences/>
+
+## 4. Veille handicap et accessibilité (indicateur 26)
+
+### DuoDay 2026 : le bilan est publié — 35 757 duos pour la dixième édition
+
+**Constaté le 13-14/12/2026 (édition du 19/11/2026)** — duoday.fr / Agefiph
+
+Attendu depuis trois semaines (suivi des fiches n° 2026-13 et 2026-14), le bilan chiffré de la dixième édition du DuoDay (19 novembre 2026) est désormais en ligne : **35 757 duos** formés (+0,9 % par rapport à 2025), **62 369 personnes en situation de handicap inscrites** (+3,1 %), **15 124 employeurs** participants et **5 333 structures accompagnantes** mobilisées. La progression des candidatures (+3,1 %) plus rapide que celle des duos (+0,9 %) confirme une demande d'immersion qui dépasse l'offre des employeurs. Aucun texte réglementaire « handicap-formation » n'a par ailleurs été identifié sur la période ; les alertes Agefiph sur les fraudes « URSSAF/DOETH » (fiche n° 2026-14) restent d'actualité.
+
+*Impact pour l'organisme : clôturer le suivi DuoDay 2026 au registre de veille handicap (indicateur 26) ; si l'organisme a accueilli un duo, formaliser le retour d'expérience comme preuve d'engagement ; sinon, inscrire l'édition 2027 au plan d'action accessibilité ; maintenir la vigilance DOETH.*
+
+Source : <https://www.duoday.fr/25-la-derniere-edition.htm> • <https://www.agefiph.fr/evenements-handicap/presentation-de-duoday-2026>
+
+## 5. Échéances à venir
+
+| Échéance | Objet |
+|---|---|
+| **14 déc. 2026, 9 h** | **Vote des quatre motions de censure (49.3 recettes PLF/PLFSS) — seuil : 288 voix ; résultat inconnu à la rédaction** |
+| **15 déc. 2026** | **Séance publique à l'Assemblée : PJL régulation de l'enseignement supérieur privé (certification qualité RNCP, Parcoursup, CFA)** |
+| ~16 déc. 2026 | Retour du PLF 2027 au Sénat en nouvelle lecture ; 49.3 attendu sur la partie dépenses (articles 88 et 89 — sort des exemptions CPF du Sénat) |
+| **17 déc. 2026, minuit** | **Fin du délai constitutionnel de 70 jours (art. 47) — au-delà, mise en vigueur du budget par ordonnance possible** |
+| 18-19 déc. 2026 | Lecture définitive du PLF 2027 visée à l'Assemblée nationale |
+| **31 déc. 2026** | **Fin de la période transitoire Qualiopi : dernier jour des audits possibles en V9 (arrêté du 28 oct. 2026)** |
+| 31 déc. 2026 | Fin des nouveaux engagements Pric ; fin de l'aide exceptionnelle aux employeurs d'apprentis (contrats conclus avant cette date) |
+| **1er janv. 2027** | **Tous les audits Qualiopi sur le référentiel V10 (33 indicateurs) ; exemption CPF « création/reprise d'entreprise » applicable si l'amendement II-218 rect. survit au texte final** |
+| Début janv. 2027 | Propositions du collectif FEEL (langues) annoncées ; décrets d'application CPF attendus après promulgation (montant de la majoration, critères des certifications exemptées) |
+| 26 janv. 2027 | Première séance 2027 de la Commission de la certification professionnelle |
+| 2 févr. 2027 | AI Act : interopérabilité des outils de détection des contenus générés par IA |
+| **2 déc. 2027** | **AI Act : régime « haut risque » pour les systèmes d'IA en éducation et formation professionnelle** |
+
+## 6. Actions à prévoir
+
+1. **Dès aujourd'hui 14 décembre (indicateur 23)** : suivre le résultat des motions de censure (vote à partir de 9 h), puis le 49.3 attendu sur la partie dépenses — c'est lui qui fixera le sort des quatre exemptions CPF votées par le Sénat (compétences transversales II-748 rect., demandeurs d'emploi II-72, secteurs prioritaires II-712 rect., création d'entreprise II-218 rect.) ; point flash interne après la lecture définitive (18-19 décembre).
+2. Corriger le registre de veille : l'amendement « artisanat » est le II-712 rect. (et identiques), non le II-70 mentionné dans la fiche n° 2026-14.
+3. Ne procéder à aucun ajustement tarifaire ou commercial CPF avant la promulgation et les décrets (montant de la majoration, liste des certifications exemptées par arrêté) ; maintenir l'information écrite neutre des candidats (150 € dus en l'état du droit, effet rétroactif éventuel au 1er octobre 2026 à mentionner avec prudence).
+4. **15 décembre** : suivre l'examen du PJL enseignement supérieur privé en séance (certification qualité obligatoire pour tout titre RNCP, certification « renforcée », article 5 financement apprentissage, article 9 CFA).
+5. **Audit Qualiopi — J-17** : achever la bascule V9→V10 (33 indicateurs) ; pour un audit avant le 31 décembre, formaliser par écrit le régime retenu avec le certificateur ; au 1er janvier, tous les supports en V10.
+6. Exploiter la fiche France compétences du 10 décembre (usages CPF) dans les prévisions commerciales 2027 : volumes CPF -11 % en 2025, bascule vers les formations longues et les demandeurs d'emploi.
+7. Analyser les cinq propositions du Medef (8 décembre) au regard du positionnement de l'organisme (obligation de résultats, financement des « projets autonomes », place de l'AFEST) ; surveiller les réactions CPME/U2P et syndicales.
+8. **Indicateur 26** : archiver le bilan DuoDay 2026 (35 757 duos) ; planifier la participation 2027 ; maintenir la vigilance fraude DOETH.
+9. Compléter le contrôle manuel des sommaires JORF du 1er au 14 décembre 2026 sur Légifrance (limite récurrente de l'outil de veille).
+
+## Méthodologie et sources
+
+Veille réalisée le 14 décembre 2026 au matin (avant le vote des motions de censure prévu à 9 h) par recherche systématique sur les sources officielles et professionnelles : Sénat (dossier législatif PLF 2027 mis à jour au 13 décembre, texte adopté n° 40 — consulté partiellement, rapports CMP n° 262-263), Assemblée nationale (dossier PJL n° 2860), France compétences (page actualités consultée en copie du 13 décembre, 6 h 10 UTC — les publications éventuelles des 13-14 décembre ne sont pas couvertes ; fiche CPF/RUF du 10 décembre), Medef (communiqué du 8 décembre), LégiFiscal, NosParlementaires, presse et sites spécialisés (CPFormation, Mon Pôle Formation, Certiforma, Thotis), duoday.fr, Agefiph. Chaque information est datée et accompagnée de l'URL de sa source. Notes et limites : le résultat des motions de censure du 14 décembre et le contenu du 49.3 sur la partie dépenses (sort définitif de l'article 89) ne sont pas connus à l'heure de la rédaction ; le détail des votes de l'article 89 provient de la presse spécialisée citant le compte rendu analytique du Sénat (séance du 6 décembre) — le compte rendu intégral n'a pas été consulté directement ; la tribune CPFormation du 11 décembre émane du groupe Lingueo, partie intéressée (formation en langues) ; la mention « six axes » et le ciblage du suramortissement avancés par Mon Pôle Formation ne sont pas confirmés par le Medef ; les positions CPME/U2P (dépêche AEF) n'ont pas pu être consultées (accès réservé) ; les sommaires JORF du 8 au 14 décembre n'ont pas été contrôlés exhaustivement (contrôle manuel à prévoir, comme signalé depuis deux semaines) ; le résultat de l'examen en commission du PJL enseignement supérieur privé (8-9 décembre) n'est pas documenté dans les sources consultées ; volets signalés calmes : innovations pédagogiques et technologiques (signaux indirects seulement), handicap réglementaire (aucun texte identifié) ; depuis la liquidation judiciaire de Centre Inffo (juillet 2026), le « Quotidien de la formation » n'alimente plus la veille.
+
+*Fiche générée et archivée automatiquement — veille Qualiopi critère 6.*
